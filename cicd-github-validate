@@ -1,0 +1,6 @@
+Repository: Przydrinic/ci-cd-final-project
+Workflow: CI workflow | Run #4
+Commit: 46f0e20 (Fix YAML indentation in workflow.yml)
+Branch: main
+Status: Success (lint-and-test passed in 23s, total duration 28s)
+URL: https://github.com/Przydrinic/ci-cd-final-project/actions
